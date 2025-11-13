@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "high-speed-resin-printer",
+      "description": "A high-speed resin 3D printer in action.",
+      "imageUrl": "https://images.unsplash.com/photo-1597765206445-a28d547c86f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHwzZCUyMHByaW50ZXJ8ZW58MHx8fHwxNzYxOTI2NDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "3d printer"
+    },
+    {
+      "id": "pcb-enclosure",
+      "description": "A custom-made PCB enclosure.",
+      "imageUrl": "https://images.unsplash.com/photo-1515630278258-407f66498911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzYxOTc3NDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "ball-screw-assembly",
+      "description": "A precision ball screw assembly for mechanical builds.",
+      "imageUrl": "https://images.unsplash.com/photo-1523559094051-53bac879eb80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWNoYW5pY2FsJTIwcGFydHxlbnwwfHx8fDE3NjIwMTk0MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical part"
+    },
+    {
+      "id": "about-us-team",
+      "description": "A diverse team of engineers collaborating in a modern workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1649521712353-e3661b4d42f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbmdpbmVlcmluZyUyMHRlYW18ZW58MHx8fHwxNzYyMDE5ODk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engineering team"
+    },
+    {
+      "id": "arduino-uno",
+      "description": "An Arduino Uno board on a workbench.",
+      "imageUrl": "https://images.unsplash.com/photo-1603732551658-5fabbafa84eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXJkdWlubyUyMHVub3xlbnwwfHx8fDE3NjIwMTk4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arduino uno"
+    },
+    {
+      "id": "raspberry-pi",
+      "description": "A Raspberry Pi 4 board with various components.",
+      "imageUrl": "https://images.unsplash.com/photo-1631553127988-36343ac5bb0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyYXNwYmVycnklMjBwaXxlbnwwfHx8fDE3NjIwMDAxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "raspberry pi"
+    },
+    {
+      "id": "stepper-motor",
+      "description": "A NEMA 17 stepper motor.",
+      "imageUrl": "https://images.unsplash.com/photo-1723730741647-caaea47ac90f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGVwcGVyJTIwbW90b3J8ZW58MHx8fHwxNzYxOTQ1MjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stepper motor"
+    },
+    {
+      "id": "breadboard-psu",
+      "description": "A power supply module connected to a breadboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1623745728422-81d46eac68ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicmVhZGJvYXJkJTIwcG93ZXJ8ZW58MHx8fHwxNzYyMDE5ODk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "breadboard power"
+    },
+    {
+      "id": "multimeter",
+      "description": "A digital multimeter showing a voltage reading.",
+      "imageUrl": "https://images.unsplash.com/photo-1615402020065-b01cca46ca41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWdpdGFsJTIwbXVsdGltZXRlcnxlbnwwfHx8fDE3NjIwMTk4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital multimeter"
+    },
+    {
+      "id": "soldering-kit",
+      "description": "A complete soldering iron kit with accessories.",
+      "imageUrl": "https://images.unsplash.com/photo-1593616307659-07f02b400e14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2xkZXJpbmclMjBpcm9ufGVufDB8fHx8MTc2MjAwNjQ2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldering iron"
+    },
+    {
+      "id": "cnc-router",
+      "description": "A CNC router carving a piece of wood.",
+      "imageUrl": "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbmMlMjByb3V0ZXJ8ZW58MHx8fHwxNzYyMDIxMTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cnc router"
+    },
+    {
+      "id": "linear-rail",
+      "description": "A set of linear rails and carriages for precise motion.",
+      "imageUrl": "https://images.unsplash.com/photo-1693576731494-624636f8fb90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaW5lYXIlMjByYWlsfGVufDB8fHx8MTc2MjAyMTE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "linear rail"
+    },
+    {
+      "id": "aluminum-extrusion",
+      "description": "2020 aluminum extrusion profiles for building frames.",
+      "imageUrl": "https://images.unsplash.com/photo-1644116713079-db356beeedfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbHVtaW51bSUyMGV4dHJ1c2lvbnxlbnwwfHx8fDE3NjIwMjExOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aluminum extrusion"
+    },
+    {
+      "id": "timing-belt",
+      "description": "GT2 timing belt and pulley for motion systems.",
+      "imageUrl": "https://images.unsplash.com/photo-1584741621183-bb35de119593?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aW1pbmclMjBiZWx0fGVufDB8fHx8MTc2MjAwMzExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "timing belt"
+    },
+    {
+      "id": "bearing-kit",
+      "description": "A kit of various 608zz bearings.",
+      "imageUrl": "https://images.unsplash.com/photo-1727292485821-f2feb8baa7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFyaW5nJTIwa2l0fGVufDB8fHx8MTc2MjAyMTE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bearing kit"
+    },
+    {
+      "id": "lead-screw",
+      "description": "An 8mm lead screw with a brass nut for linear actuators.",
+      "imageUrl": "https://images.unsplash.com/photo-1756007488944-86ed819863b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsZWFkJTIwc2NyZXd8ZW58MHx8fHwxNzYyMDIxMTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lead screw"
+    },
+    {
+      "id": "filament-spool",
+      "description": "A spool of 3D printer filament.",
+      "imageUrl": "https://images.unsplash.com/photo-1760894942780-2b4b82a42ac3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaWxhbWVudCUyMHNwb29sfGVufDB8fHx8MTc2MjAyMTQ0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "filament spool"
+    },
+    {
+      "id": "anti-backlash-nut",
+      "description": "An anti-backlash nut for a lead screw.",
+      "imageUrl": "https://images.unsplash.com/photo-1611255147503-daf66da21ab4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0OCUyMG51dHxlbnwwfHx8fDE3NjIwMjE0NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "t8 nut"
+    }
+  ]
+}
